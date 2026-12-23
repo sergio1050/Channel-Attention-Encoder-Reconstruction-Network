@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+checkpoints/
+eval_outputs/
+*.pt
+*.pth
+*.npy
+*.zip
+.env
+.vscode/
+.DS_Store
+data/
+trafficnet/
